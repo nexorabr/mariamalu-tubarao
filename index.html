@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Maria Malu doces e salgados | Tubarão</title><meta name="description" content="Docinhos, salgados e doces de vitrine em Tubarão. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2a140d;--cacau2:#3d2015;--mor:#c42a45;--creme:#f7e9cc;--papel:#fff7e6;--ouro:#e8b84a}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Mukta,sans-serif;color:var(--cacau);background:var(--papel);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.btn,[data-btn]{display:inline-block;background:var(--mor);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:4px;border:2px solid var(--cacau)}
+.sec{padding:64px 22px}
+.in{max-width:1080px;margin:0 auto}
+.lab{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:12px;color:var(--mor)}
+.dk .lab{color:var(--ouro)}
+.dk{background:var(--cacau);color:var(--creme)}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+.top{display:grid;grid-template-columns:minmax(0,1fr);background:var(--cacau);color:var(--creme)}
+.top .pic{height:62vw;min-height:300px;max-height:520px;order:-1}
+.top .tx{padding:34px 22px 56px}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:16px;color:#fff}
+.top h1 em{font-style:normal;color:var(--ouro)}
+.top p{max-width:30em;margin-bottom:24px}
+.nota{margin-top:22px;font-weight:700;color:var(--ouro)}
+.frase{background:var(--mor);color:#fff;padding:70px 22px;text-align:center}
+.frase p{font-family:'Alfa Slab One',serif;font-size:clamp(28px,7vw,52px);line-height:1.15;max-width:18em;margin:0 auto}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff;border:2px solid var(--cacau);display:grid;grid-template-columns:minmax(0,1fr)}
+.card .pic{aspect-ratio:4/5}
+.card .tx{padding:22px}.card h3{font-size:26px;margin-bottom:8px}.card p{margin-bottom:18px}
+.oc{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.oc div{border-top:3px solid var(--ouro);padding-top:14px}.oc h3{font-size:22px;margin-bottom:6px;color:#fff}
+.casa{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{aspect-ratio:3/4}
+.casa p{margin-bottom:14px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal .pic{aspect-ratio:3/4}.gal .pic:nth-child(3n){aspect-ratio:1}
+.deps{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+figure{border:2px solid var(--cacau);padding:24px;border-radius:4px}
+blockquote{font-size:19px;margin-bottom:14px}figcaption{font-weight:700;color:var(--mor)}
+form[data-pedido]{background:#fff;border:2px solid var(--cacau);padding:26px;max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:16px;display:grid;gap:8px}legend{font-family:'Alfa Slab One',serif;font-size:24px;margin-bottom:12px}
+fieldset label{display:block;border:2px solid var(--cacau);padding:12px 14px;border-radius:4px;cursor:pointer;background:var(--papel)}
+fieldset label:has(input[type=checkbox]:checked){background:var(--mor);color:#fff;border-color:var(--cacau)}
+label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+form input[type=text]{width:100%;padding:12px;border:2px solid var(--cacau);border-radius:4px;font:inherit;margin:6px 0 16px}
+[data-msg]{background:var(--creme);padding:14px;border-radius:4px;margin-bottom:18px;font-size:16px}
+details{border-bottom:2px solid var(--cacau);padding:18px 0}summary{font-weight:700;font-size:19px;cursor:pointer}details p{margin-top:10px}
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(247,233,204,.3)}
+footer{background:#1a0c07;color:var(--creme);padding:34px 22px 110px;text-align:center;font-size:15px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:9}
+.fixo.on{transform:none}
+@media(min-width:800px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.top .pic{order:2;height:auto;max-height:none}.top .tx{align-self:center;padding:60px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.oc{grid-template-columns:repeat(3,minmax(0,1fr))}.casa{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.deps{grid-template-columns:repeat(2,minmax(0,1fr))}.hor{grid-template-columns:repeat(2,minmax(0,1fr))}.fixo{display:none}}
+</style></head><body>
+<header class="top"><div class="pic"><img src="img/hero.jpg" alt="Docinhos de festa com morango" style="object-position:50% 8%" data-abre="0"></div>
+<div class="tx"><div class="lab" data-abre="0" style="color:var(--ouro)">Tubarão · Revoredo</div><h1 data-abre="1">Doces e salgados <em>feitos com carinho</em></h1>
+<p data-abre="2">Docinhos de festa, salgados fritos e doces de vitrine. Escolha o que quer e peça direto no WhatsApp.</p>
+<div data-abre="3"><a data-btn href="#pedido">Montar meu pedido</a></div><p class="nota" data-abre="4">4,9 no Google · 49 avaliações</p></div></header>
+<div class="frase"><p data-palavras>Para a mesa da festa e para o café de todo dia.</p></div>
+<section class="sec" id="vitrine"><div class="in"><div class="lab">Vitrine</div><h2>O que sai da Maria Malu</h2><div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/brigadeiro.jpg" alt="Brigadeiros" loading="lazy"></div><div class="tx"><h3>Brigadeiros</h3><p>Docinho de festa em forminha, brigadeiro de chocolate com granulado.</p><a data-btn href="https://wa.me/5548999449164?text=Oi%2C%20Maria%20Malu%21%20Vim%20pelo%20site%20e%20quero%20pedir%20brigadeiros.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir brigadeiros</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/beijinho.jpg" alt="Beijinhos" loading="lazy"></div><div class="tx"><h3>Beijinhos</h3><p>Docinhos claros, um a um na forminha, para a mesa da festa.</p><a data-btn href="https://wa.me/5548999449164?text=Oi%2C%20Maria%20Malu%21%20Vim%20pelo%20site%20e%20quero%20pedir%20beijinhos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir beijinhos</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/morango.jpg" alt="Docinhos com morango" loading="lazy"></div><div class="tx"><h3>Docinhos com morango</h3><p>Morango fresco em cima, para quando a mesa precisa de cor.</p><a data-btn href="https://wa.me/5548999449164?text=Oi%2C%20Maria%20Malu%21%20Vim%20pelo%20site%20e%20quero%20pedir%20docinhos%20com%20morango.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir docinhos com morango</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/salgados.jpg" alt="Salgados fritos" loading="lazy"></div><div class="tx"><h3>Salgados fritos</h3><p>Caixa cheia de salgadinhos dourados, para o lanche e para a festa.</p><a data-btn href="https://wa.me/5548999449164?text=Oi%2C%20Maria%20Malu%21%20Vim%20pelo%20site%20e%20quero%20pedir%20salgados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir salgados</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/paes.jpg" alt="Mini pães" loading="lazy"></div><div class="tx"><h3>Mini pães</h3><p>Mini pães com gergelim, bons para o lanche da tarde.</p><a data-btn href="https://wa.me/5548999449164?text=Oi%2C%20Maria%20Malu%21%20Vim%20pelo%20site%20e%20quero%20pedir%20mini%20p%C3%A3es.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir mini pães</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/vitrine.jpg" alt="Doces da vitrine" loading="lazy"></div><div class="tx"><h3>Doces da vitrine</h3><p>Tortas, brownies e copinhos esperando no balcão.</p><a data-btn href="https://wa.me/5548999449164?text=Oi%2C%20Maria%20Malu%21%20Vim%20pelo%20site%20e%20quero%20pedir%20doces%20da%20vitrine.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir doces da vitrine</a></div></article></div></div></section>
+<section class="sec dk"><div class="in"><div class="lab">Quando pedir</div><h2>Tem hora certa para cada um</h2><div class="oc">
+<div><h3>Festa</h3><p>Docinhos e salgados para a mesa ficar cheia.</p></div><div><h3>Café da tarde</h3><p>Mini pães, doces e salgados para dividir.</p></div><div><h3>Presente</h3><p>Uma caixa de docinhos para levar a quem você gosta.</p></div></div></div></section>
+<section class="sec"><div class="in casa"><div class="pic" data-entra="foto"><img src="img/vitrine2.jpg" alt="Vitrine de salgados" loading="lazy"></div><div><div class="lab">A loja</div><h2>Passe no balcão</h2>
+<p>Av. Expedicionário José Pedro Coelho, 2770, Revoredo, Tubarão - SC.</p><p>De segunda a sexta das 8h às 18h30, sábado das 8h às 16h30.</p><p><a data-btn href="https://maps.google.com/?cid=12116049538564550555" target="_blank" rel="noopener">Ver no mapa</a></p></div></div></section>
+<section class="sec dk"><div class="in"><div class="lab">Galeria</div><h2>Mais do que sai da cozinha</h2><div class="gal"><div class="pic"><img src="img/g1.jpg" alt="Docinhos e salgados da Maria Malu" loading="lazy"></div><div class="pic"><img src="img/g2.jpg" alt="Docinhos e salgados da Maria Malu" loading="lazy"></div><div class="pic"><img src="img/g3.jpg" alt="Docinhos e salgados da Maria Malu" loading="lazy"></div><div class="pic"><img src="img/g4.jpg" alt="Docinhos e salgados da Maria Malu" loading="lazy"></div><div class="pic"><img src="img/g5.jpg" alt="Docinhos e salgados da Maria Malu" loading="lazy"></div><div class="pic"><img src="img/g6.jpg" alt="Docinhos e salgados da Maria Malu" loading="lazy"></div></div></div></section>
+<section class="sec"><div class="in"><div class="lab">Quem já provou</div><h2 style="color:var(--cacau)">Quem deu 5 estrelas</h2><div class="deps" style="--x:0"><figure data-entra="sobe"><blockquote>“Temos muita sorte de ter em nossa região pessoas tão incríveis e que amam tanto o que fazem. É perceptível o carinho e atenção em cada produto. Os bolos de pote são viciantes, estou deixando meu salário aqui todos os meses 🤣”</blockquote><figcaption>Will P. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Melhores docinhos e salgados! Mas o melhor, sem dúvidas, é o pastel de pizza! Amo! 🩷🩷”</blockquote><figcaption>Julia M. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Experiência maravilhosa! Lanches caprichados, ingredientes frescos e atendimento impecável. Dá para ver o cuidado em cada detalhe. Super recomendo! TENHO QUE PASSAR TODO DIA PARA COMER UM DOCINHO”</blockquote><figcaption>Patrícia L. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Excelente, ótimo atendimento,  simpatia e sem contar a qualidade dos alimentos.  Não lembr ter comido um misto quente tão delicioso...”</blockquote><figcaption>Rafael C. · 5 estrelas no Google</figcaption></figure></div></div></section>
+<section class="sec" id="pedido" style="background:var(--creme)"><div class="in"><div class="lab">Pedido</div><h2>Monte o seu pedido</h2>
+<form data-pedido="5548999449164" data-oi="Oi, Maria Malu! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e para quando fica pronto?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="brigadeiros" checked>Brigadeiros</label><label><input type="checkbox" value="beijinhos">Beijinhos</label><label><input type="checkbox" value="docinhos com morango">Docinhos com morango</label><label><input type="checkbox" value="salgados fritos">Salgados fritos</label><label><input type="checkbox" value="mini pães">Mini pães</label><label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Maria Malu! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia href="https://wa.me/5548999449164" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="sec"><div class="in"><div class="lab">Dúvidas</div><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sexta, 8h às 18h30. Sábado, 8h às 16h30. Domingo fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: Av. Expedicionário José Pedro Coelho, 2770, Revoredo, Tubarão.</p></details></div></section>
+<section class="sec dk"><div class="in hor"><div><div class="lab">Horário</div><h2>Quando abrimos</h2><ul><li><span>Segunda a sexta</span><span>8h às 18h30</span></li><li><span>Sábado</span><span>8h às 16h30</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div>
+<div><div class="lab">Endereço</div><h2>Onde estamos</h2><p>Av. Expedicionário José Pedro Coelho, 2770<br>Revoredo, Tubarão - SC<br>(48) 99944-9164</p><p style="margin-top:18px"><a data-btn href="https://wa.me/5548999449164" target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div></div></section>
+<footer>Maria Malu doces e salgados · Tubarão - SC</footer>
+<a class="btn fixo" data-btn href="https://wa.me/5548999449164" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
